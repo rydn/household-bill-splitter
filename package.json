@@ -1,0 +1,17 @@
+{
+  "name": "household-expense-capturer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Photograph a till slip, extract line items with Gemini, split between Ryan & Jo, and append to a monthly tab in a Google Sheet.",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:app": "npm --prefix app run start",
+    "dev:web": "npm --prefix app run web",
+    "dev": "concurrently -n server,app -c blue,green \"npm:dev:server\" \"npm:dev:app\"",
+    "install:all": "npm --prefix server install && npm --prefix app install",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix app run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

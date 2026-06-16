@@ -1,0 +1,10 @@
+# Backend secrets and persisted state
+.env
+.env.local
+
+# Local JSON store: per-user OAuth refresh tokens + chosen spreadsheet ids
+data/
+
+# Build output
+dist/
+node_modules/

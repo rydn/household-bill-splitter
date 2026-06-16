@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Household Expense Capturer",
+    "slug": "household-expense-capturer",
+    "scheme": "hec",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.household.expensecapturer",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Take a photo of a till slip to capture an expense.",
+        "NSPhotoLibraryUsageDescription": "Pick a photo of a till slip to capture an expense."
+      }
+    },
+    "android": {
+      "package": "com.household.expensecapturer"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pick a photo of a till slip to capture an expense.",
+          "cameraPermission": "Take a photo of a till slip to capture an expense."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
